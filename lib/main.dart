@@ -12,7 +12,7 @@ class SalonBettellApp extends StatelessWidget {
     return MaterialApp(
       title: 'Salón Bettell',
       debugShowCheckedModeBanner: false,
-      theme: ThemeDa
+      theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.pinkAccent),
         useMaterial3: true,
       ),
